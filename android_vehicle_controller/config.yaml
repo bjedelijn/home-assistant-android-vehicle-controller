@@ -1,0 +1,27 @@
+name: Android Vehicle Controller
+version: "0.1.0-beta.1"
+slug: android_vehicle_controller
+description: Configurable Android ADB connectivity for vehicle apps
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: manual
+init: false
+host_network: true
+services:
+  - mqtt:need
+options:
+  device_host: ""
+  device_port: 0
+  device_id: vehicle_android
+  provider: volkswagen
+  app_package: com.volkswagen.weconnect
+  dashboard_package: de.ozerov.fully
+schema:
+  device_host: str
+  device_port: int(0,65535)
+  device_id: str
+  provider: str
+  app_package: str
+  dashboard_package: str
