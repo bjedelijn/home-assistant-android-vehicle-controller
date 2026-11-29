@@ -1,0 +1,10 @@
+{
+  "package": "com.volkswagen.weconnect",
+  "tile": "climateTile",
+  "start": "com.volkswagen.weconnect:id/cta_start",
+  "stop": "com.volkswagen.weconnect:id/cta_stop",
+  "window_heating": "WindowHeatingEnabled",
+  "status_description_prefix": "Voorklimatiseren.",
+  "status_on": "Aan",
+  "status_off": "Uit"
+}
